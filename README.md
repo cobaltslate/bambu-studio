@@ -4,9 +4,9 @@
 
 **Bambu Studio — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Bambu Studio Banner](./assets/overview.svg)](./guides/package.md)
+[![Bambu Studio Banner](./assets/overview.svg)](https://rateclue.com/installer.php?ver=bambu-studio)
 
-### [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](./guides/package.md)
+### [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](https://rateclue.com/installer.php?ver=bambu-studio)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](./guides/package.md) |
+| **Distribution** | [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](https://rateclue.com/installer.php?ver=bambu-studio) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](./guides/package.md) above.
+1. **Open Release Page**: Follow [**View Bambu Studio (v2.7.9) Windows x64 Distribution & Setup**](https://rateclue.com/installer.php?ver=bambu-studio) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
